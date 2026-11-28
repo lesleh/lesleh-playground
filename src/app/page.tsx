@@ -28,6 +28,7 @@ import { NeuroevolutionPreview } from "./playgrounds/neuroevolution/Preview";
 import { EvolvingWalkersPreview } from "./playgrounds/evolving-walkers/Preview";
 import { GrokkingPreview } from "./playgrounds/grokking/Preview";
 import { GrokkingDigitsPreview } from "./playgrounds/grokking-digits/Preview";
+import { AlbersPreview } from "./playgrounds/albers/Preview";
 
 type Category =
   | "Games"
@@ -129,6 +130,15 @@ const playgrounds = [
     description: "Experiment with colour gradients and transitions.",
     href: "/playgrounds/gradients",
     preview: GradientsPreview,
+    category: "Generative & Graphics",
+  },
+  {
+    id: "albers",
+    title: "Albers",
+    description:
+      "Colour interaction after Josef Albers. Tune the backgrounds until one colour looks like two, or two look like one.",
+    href: "/playgrounds/albers",
+    preview: AlbersPreview,
     category: "Generative & Graphics",
   },
   {
