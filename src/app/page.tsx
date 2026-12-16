@@ -9,6 +9,7 @@ import { LightsOutPreview } from "./playgrounds/lights-out/Preview";
 import { UnitPricePreview } from "./playgrounds/unit-price/Preview";
 import { SubgridCardsPreview } from "./playgrounds/subgrid-cards/Preview";
 import { GradientsPreview } from "./playgrounds/gradients/Preview";
+import { KittyComposerPreview } from "./playgrounds/kitty-composer/Preview";
 import { GraphsPreview } from "./playgrounds/graphs/Preview";
 import { PlanetsPreview } from "./playgrounds/planets/Preview";
 import { FoodAnalyzerPreview } from "./playgrounds/food-analyzer/Preview";
@@ -122,6 +123,15 @@ const playgrounds = [
     href: "/playgrounds/subgrid-cards",
     preview: SubgridCardsPreview,
     category: "Interface & Motion",
+  },
+  {
+    id: "kitty-composer",
+    title: "Kitty Composer",
+    description:
+      "A TikTok video of my Mac app's pixel cats, drawn live from its composition. Scrub it, outline every sprite, turn layers off and move the camera.",
+    href: "/playgrounds/kitty-composer",
+    preview: KittyComposerPreview,
+    category: "Generative & Graphics",
   },
   {
     id: "gradients",
